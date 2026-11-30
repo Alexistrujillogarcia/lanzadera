@@ -30,8 +30,8 @@
   .card .top{display:flex;align-items:center;gap:4mm;margin-bottom:2.5mm}
   .card .ico{width:18mm;height:18mm;flex:none}
   .card .ico img{width:100%;height:100%;object-fit:contain;display:block}
-  .card .ico.dbl{width:34mm;display:flex;gap:2mm}
-  .card .ico.dbl img{width:16mm;height:16mm}
+  .card .ico.dbl{width:38mm;display:flex;gap:2mm}
+  .card .ico.dbl img{width:18mm;height:18mm}
   .card .n{font-size:22pt;line-height:.95;color:var(--wh)}
   .card .n span{color:var(--or)}
   .card .n .en{display:block;font-family:'Montserrat',sans-serif;letter-spacing:.02em;margin-top:.8mm;line-height:1.2}
@@ -48,19 +48,37 @@
   .flat .d{font-size:9pt;color:var(--tx);font-weight:500;line-height:1.45}
   .flat .d b{color:var(--wh)}
 
-  .notes{margin-top:5mm;background:var(--bk2);border:0.35mm solid var(--line);border-radius:3mm;padding:5mm 6mm;display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}
+  .notes{margin-top:6mm;background:var(--bk2);border:0.35mm solid var(--line);border-radius:3mm;padding:6mm 6mm;display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}
   .notes .h{font-size:13pt;color:var(--wh)}
   .notes .h span{color:var(--or)}
-  .notes p{font-size:8.5pt;color:var(--tx);font-weight:500;line-height:1.45;margin-top:1mm}
+  .notes p{font-size:9pt;color:var(--tx);font-weight:500;line-height:1.45;margin-top:1mm}
   .notes p .en{display:block}
 
-  .dep{margin-top:5mm;background:linear-gradient(90deg,rgba(244,123,32,.22),rgba(244,123,32,.06));border:0.35mm solid rgba(244,123,32,.6);border-radius:3mm;padding:4mm 6mm;display:flex;align-items:center;gap:5mm}
+  .dep{margin-top:6mm;background:linear-gradient(90deg,rgba(244,123,32,.22),rgba(244,123,32,.06));border:0.35mm solid rgba(244,123,32,.6);border-radius:3mm;padding:4mm 6mm;display:flex;align-items:center;gap:5mm}
   .dep .ico{width:12mm;height:12mm;flex:none}
   .dep .ico svg{width:100%;height:100%}
   .dep .h{font-size:15pt;color:var(--wh);line-height:1}
   .dep .h span{color:var(--or)}
-  .dep p{font-size:9pt;color:var(--tx);font-weight:500;line-height:1.45;margin-top:1mm}
+  .dep p{font-size:9.5pt;color:var(--tx);font-weight:500;line-height:1.45;margin-top:1mm}
   .dep p .en{display:block;font-size:7pt}
+
+  .card.wide{margin-top:7mm;display:grid;grid-template-columns:72mm 1fr;gap:5mm;align-items:center;padding:6mm 6mm}
+  .card.wide .n{font-size:20pt}
+  .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm}
+  .tiles.one{grid-template-columns:1fr}
+  .tiles.two{grid-template-columns:1fr 1fr}
+  .tile{background:rgba(255,255,255,.045);border:0.3mm solid var(--line);border-radius:2.5mm;padding:4mm 2mm;text-align:center}
+  .tile .l{font-size:9.5pt;white-space:nowrap;font-weight:600;color:var(--wh);line-height:1.2}
+  .tile .l .en{display:block;margin-top:.3mm}
+  .tile .pr{font-size:30pt;color:var(--or);line-height:1;margin-top:2mm;white-space:nowrap}
+  .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5mm;margin-top:6mm}
+  .grid3 .card{padding:6mm 6mm}
+  .grid3 .tile .pr{font-size:34pt}
+  .grid3 .tile{padding:5mm 2mm}
+  .grid3 .card{display:flex;flex-direction:column}
+  .grid3 .card .top{margin-bottom:5mm}
+  .grid3 .card .tiles{margin-top:auto}
+  .grid3 .n{font-size:20pt}
   footer{position:absolute;left:12mm;right:12mm;bottom:8mm;border-top:0.35mm solid var(--line);padding-top:3mm;display:flex;align-items:flex-end;justify-content:space-between}
   footer img{height:16mm}
   footer .c{text-align:right;font-size:8pt;color:var(--mu);line-height:1.6;font-weight:500}
@@ -80,61 +98,49 @@
     </div>
   </header>
 
-  <div class="grid">
+  <div class="card wide">
+    <div class="top" style="margin-bottom:0">
+      <div class="ico dbl"><img src="icons/tabla-de-surf.png" alt=""><img src="icons/bodyboard-aletas.png" alt=""></div>
+      <div>
+        <div class="n bebas">Tabla de surf <span>o bodyboard</span><span class="en">Surfboard or bodyboard</span></div>
+        <div class="sub">Softboard, tabla rígida o bodyboard con aletas</div>
+      </div>
+    </div>
+    <div class="tiles">
+      <div class="tile"><div class="l">2 horas<span class="en">2 hours</span></div><div class="pr bebas">15 €</div></div>
+      <div class="tile"><div class="l">4-5 horas<span class="en">4-5 hours</span></div><div class="pr bebas">18 €</div></div>
+      <div class="tile"><div class="l">1 día<span class="en">1 day</span></div><div class="pr bebas">20 €</div></div>
+      <div class="tile"><div class="l">5 días<span class="en">5 days</span></div><div class="pr bebas">90 €</div></div>
+    </div>
+  </div>
+
+  <div class="grid3">
     <div class="card">
       <div class="top">
-        <div class="ico dbl"><img src="icons/tabla-de-surf.png" alt=""><img src="icons/bodyboard-aletas.png" alt=""></div>
-        <div>
-          <div class="n bebas">Tabla de surf <span>o bodyboard</span><span class="en">Surfboard or bodyboard</span></div>
-          <div class="sub">Softboard, tabla rígida o bodyboard con aletas</div>
-        </div>
+        <div class="ico"><img src="icons/neopreno.png" alt=""></div>
+        <div><div class="n bebas">Neopreno<span class="en">Wetsuit</span></div></div>
       </div>
-      <table>
-        <tr><td>2 horas<span class="en">2 hours</span></td><td class="pr">15 €</td></tr>
-        <tr><td>4 - 5 horas<span class="en">4 - 5 hours</span></td><td class="pr">18 €</td></tr>
-        <tr><td>1 día<span class="en">1 day</span></td><td class="pr">20 €</td></tr>
-        <tr><td>5 días<span class="en">5 days</span></td><td class="pr">90 €</td></tr>
-      </table>
+      <div class="tiles one">
+        <div class="tile"><div class="l">Cualquier duración<span class="en">Any duration</span></div><div class="pr bebas">10 €</div></div>
+      </div>
     </div>
-
-    <div class="col">
-      <div class="card flat">
-        <div>
-          <div class="top" style="margin-bottom:1.5mm">
-            <div class="ico"><img src="icons/neopreno.png" alt=""></div>
-            <div>
-              <div class="n bebas">Neopreno<span class="en">Wetsuit</span></div>
-              <div class="sub">2 horas, 4-5 horas o 1 día</div>
-            </div>
-          </div>
-        </div>
-        <div class="big">10 €</div>
+    <div class="card">
+      <div class="top">
+        <div class="ico"><img src="icons/escarpines.png" alt=""></div>
+        <div><div class="n bebas">Escarpines<span class="en">Booties</span></div></div>
       </div>
-
-      <div class="card flat">
-        <div>
-          <div class="top" style="margin-bottom:1.5mm">
-            <div class="ico"><img src="icons/escarpines.png" alt=""></div>
-            <div>
-              <div class="n bebas">Escarpines<span class="en">Booties</span></div>
-              <div class="sub">Por alquiler</div>
-            </div>
-          </div>
-        </div>
-        <div class="big">5 €</div>
+      <div class="tiles one">
+        <div class="tile"><div class="l">Por alquiler<span class="en">Per rental</span></div><div class="pr bebas">5 €</div></div>
       </div>
-
-      <div class="card">
-        <div class="top" style="margin-bottom:1.5mm">
-          <div class="ico"><img src="icons/standup-paddle.png" alt=""></div>
-          <div>
-            <div class="n bebas">Stand up <span>paddle</span><span class="en">SUP board and paddle</span></div>
-          </div>
-        </div>
-        <table>
-          <tr><td>2 horas<span class="en">2 hours</span></td><td class="pr">20 €</td></tr>
-          <tr><td>1 día<span class="en">1 day</span></td><td class="pr">30 €</td></tr>
-        </table>
+    </div>
+    <div class="card">
+      <div class="top">
+        <div class="ico"><img src="icons/standup-paddle.png" alt=""></div>
+        <div><div class="n bebas">Stand up <span>paddle</span><span class="en">SUP board and paddle</span></div></div>
+      </div>
+      <div class="tiles two">
+        <div class="tile"><div class="l">2 horas<span class="en">2 hours</span></div><div class="pr bebas">20 €</div></div>
+        <div class="tile"><div class="l">1 día<span class="en">1 day</span></div><div class="pr bebas">30 €</div></div>
       </div>
     </div>
   </div>
