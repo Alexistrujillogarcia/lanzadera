@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Alquileres Kontraola Surf School (naranja)</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+  @page { size: A4 portrait; margin: 0; }
+  :root{ --bk:#121212; --bk2:#1C1C1C; --or:#F47B20; --or2:#FF9A3C; --wh:#FFFFFF; --mu:#B8B8B8; --tx:#E6E6E6; --line:rgba(255,255,255,.14); }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:210mm;height:297mm;background:var(--bk)}
+  body{font-family:'Montserrat',sans-serif;color:var(--wh);-webkit-font-smoothing:antialiased;overflow:hidden}
+  .page{position:relative;width:210mm;height:297mm;overflow:hidden;background:var(--bk);padding:0 12mm}
+  .bebas{font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:.03em}
+  .stripe{position:absolute;left:0;right:0;top:0;height:5mm;background:var(--or)}
+  .en{font-size:6.5pt;color:var(--mu);opacity:.8;font-style:italic;font-weight:500;letter-spacing:.02em}
+
+  header{display:flex;align-items:center;gap:8mm;padding:10mm 0 5mm 0;border-bottom:0.5mm solid var(--or)}
+  header img{width:30mm;height:30mm}
+  header .t h1{font-size:42pt;line-height:.9;color:var(--wh)}
+  header .t h1 span{color:var(--or)}
+  header .t .hen{font-size:7pt;letter-spacing:.28em;text-transform:uppercase;color:var(--or2);font-weight:700;margin-top:1.5mm}
+  header .t .valid{font-size:8.5pt;color:var(--mu);margin-top:2mm;font-weight:500}
+  header .t .valid b{color:var(--wh);font-weight:600}
+  header .t .valid .en2{display:block;font-size:6.5pt;color:var(--mu);opacity:.8;margin-top:.6mm;font-style:italic}
+
+  .grid{display:grid;grid-template-columns:1.15fr 1fr;gap:5mm;margin-top:7mm}
+  .card{background:var(--bk2);border:0.35mm solid var(--line);border-radius:3mm;padding:5.5mm 6mm;position:relative;overflow:hidden}
+  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1.6mm;background:var(--or)}
+  .card .top{display:flex;align-items:center;gap:4mm;margin-bottom:2.5mm}
+  .card .ico{width:17mm;height:17mm;flex:none}
+  .card .ico svg{width:100%;height:100%}
+  .card .n{font-size:22pt;line-height:.95;color:var(--wh)}
+  .card .n span{color:var(--or)}
+  .card .n .en{display:block;font-family:'Montserrat',sans-serif;letter-spacing:.02em;margin-top:.8mm;line-height:1.2}
+  .card .sub{font-size:8.5pt;color:var(--tx);font-weight:500;margin-top:.5mm}
+  table{width:100%;border-collapse:collapse}
+  td{padding:3.2mm 2mm;font-size:10.5pt;border-bottom:0.25mm solid var(--line);font-weight:600;color:var(--wh);white-space:nowrap}
+  td .en{display:block}
+  td.pr{font-family:'Bebas Neue',sans-serif;font-size:22pt;color:var(--or);letter-spacing:.03em;text-align:right}
+  tr:last-child td{border-bottom:none}
+  .big{font-family:'Bebas Neue',sans-serif;font-size:46pt;color:var(--or);line-height:1;letter-spacing:.02em;white-space:nowrap}
+  .big small{font-family:'Montserrat',sans-serif;font-size:8pt;color:var(--mu);font-weight:600;letter-spacing:.05em;margin-left:1.5mm}
+  .col{display:flex;flex-direction:column;gap:5mm}
+  .flat{display:flex;align-items:center;justify-content:space-between;gap:4mm}
+  .flat .d{font-size:9pt;color:var(--tx);font-weight:500;line-height:1.45}
+  .flat .d b{color:var(--wh)}
+
+  .notes{margin-top:5mm;background:var(--bk2);border:0.35mm solid var(--line);border-radius:3mm;padding:5mm 6mm;display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}
+  .notes .h{font-size:13pt;color:var(--wh)}
+  .notes .h span{color:var(--or)}
+  .notes p{font-size:8.5pt;color:var(--tx);font-weight:500;line-height:1.45;margin-top:1mm}
+  .notes p .en{display:block}
+
+  .dep{margin-top:5mm;background:linear-gradient(90deg,rgba(244,123,32,.22),rgba(244,123,32,.06));border:0.35mm solid rgba(244,123,32,.6);border-radius:3mm;padding:4mm 6mm;display:flex;align-items:center;gap:5mm}
+  .dep .ico{width:12mm;height:12mm;flex:none}
+  .dep .ico svg{width:100%;height:100%}
+  .dep .h{font-size:15pt;color:var(--wh);line-height:1}
+  .dep .h span{color:var(--or)}
+  .dep p{font-size:9pt;color:var(--tx);font-weight:500;line-height:1.45;margin-top:1mm}
+  .dep p .en{display:block;font-size:7pt}
+  footer{position:absolute;left:12mm;right:12mm;bottom:8mm;border-top:0.35mm solid var(--line);padding-top:3mm;display:flex;align-items:flex-end;justify-content:space-between}
+  footer img{height:16mm}
+  footer .c{text-align:right;font-size:8pt;color:var(--mu);line-height:1.6;font-weight:500}
+  footer .c b{color:var(--wh);font-weight:700}
+  footer .c .tel{font-family:'Bebas Neue',sans-serif;font-size:16pt;color:var(--or);letter-spacing:.05em;line-height:1.1}
+
+  /* ---- variante naranja ---- */
+  html,body,.page{background:var(--or)}
+  .stripe{background:#121212}
+  header{border-bottom-color:#121212}
+  header .t h1{color:#121212} header .t h1 span{color:#fff}
+  header .t .hen{color:#121212} header .t .valid{color:rgba(0,0,0,.72)} header .t .valid b{color:#121212} header .t .valid .en2{color:rgba(0,0,0,.65)}
+  .card,.notes,.dep{background:#161616;border-color:rgba(0,0,0,.35);box-shadow:0 2mm 6mm rgba(0,0,0,.18)}
+  .card::before{background:#fff}
+  footer{left:0;right:0;bottom:0;padding:4mm 12mm 7mm 12mm;background:#121212;border-top:none}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="stripe"></div>
+  <header>
+    <img src="badge.png" alt="Kontraola">
+    <div class="t">
+      <h1 class="bebas">Alquiler de <span>material</span></h1>
+      <div class="hen">Surf equipment rentals</div>
+      <div class="valid">Válido desde el <b>1 de diciembre de 2026</b> · Precios por persona · IGIC incluido<span class="en2">Valid from 1 December 2026 · Prices per person · Tax included</span></div>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <div class="top">
+        <div class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="#F47B20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 6c14 0 26 30 26 54S64 94 50 94 24 84 24 60 36 6 50 6z"/><path d="M50 22v56M38 60l12 12 12-12"/></svg></div>
+        <div>
+          <div class="n bebas">Tabla de surf <span>o bodyboard</span><span class="en">Surfboard or bodyboard</span></div>
+          <div class="sub">Softboard, tabla rígida o bodyboard con aletas</div>
+        </div>
+      </div>
+      <table>
+        <tr><td>2 horas<span class="en">2 hours</span></td><td class="pr">15 €</td></tr>
+        <tr><td>4 - 5 horas<span class="en">4 - 5 hours</span></td><td class="pr">18 €</td></tr>
+        <tr><td>1 día<span class="en">1 day</span></td><td class="pr">20 €</td></tr>
+        <tr><td>5 días<span class="en">5 days</span></td><td class="pr">90 €</td></tr>
+      </table>
+    </div>
+
+    <div class="col">
+      <div class="card flat">
+        <div>
+          <div class="top" style="margin-bottom:1.5mm">
+            <div class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="#F47B20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M38 10h24l6 8 20 6-4 26-12-2v44H28V48l-12 2-4-26 20-6z"/><path d="M38 10c2 8 22 8 24 0"/></svg></div>
+            <div>
+              <div class="n bebas">Neopreno<span class="en">Wetsuit</span></div>
+              <div class="sub">2 horas, 4-5 horas o 1 día</div>
+            </div>
+          </div>
+        </div>
+        <div class="big">10 €</div>
+      </div>
+
+      <div class="card flat">
+        <div>
+          <div class="top" style="margin-bottom:1.5mm">
+            <div class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="#F47B20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M34 10h24v38l22 16c6 4 6 14-2 16H24c-8 0-10-8-6-14l16-18z"/><path d="M34 26h24"/></svg></div>
+            <div>
+              <div class="n bebas">Escarpines<span class="en">Booties</span></div>
+              <div class="sub">Por alquiler</div>
+            </div>
+          </div>
+        </div>
+        <div class="big">5 €</div>
+      </div>
+
+      <div class="card">
+        <div class="top" style="margin-bottom:1.5mm">
+          <div class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="#F47B20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 70c0-10 10-16 42-16s42 6 42 16-10 16-42 16S8 80 8 70z"/><path d="M62 8L40 50"/><path d="M58 6c8-2 12 4 10 10"/></svg></div>
+          <div>
+            <div class="n bebas">Stand up <span>paddle</span><span class="en">SUP board and paddle</span></div>
+          </div>
+        </div>
+        <table>
+          <tr><td>2 horas<span class="en">2 hours</span></td><td class="pr">20 €</td></tr>
+          <tr><td>1 día<span class="en">1 day</span></td><td class="pr">30 €</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="notes">
+    <div>
+      <div class="h bebas">Taquillas <span>y duchas</span></div>
+      <p>Guarda tus cosas en nuestras taquillas y dúchate en la escuela al terminar.<span class="en">Lockers and showers available at the school.</span></p>
+    </div>
+    <div>
+      <div class="h bebas">Primera línea <span>de playa</span></div>
+      <p>Recoge el material en la escuela y sal directo al agua en Playa de Las Américas.<span class="en">Pick up your gear and walk straight into the water.</span></p>
+    </div>
+    <div>
+      <div class="h bebas">¿Prefieres <span>una clase?</span></div>
+      <p>Consulta nuestras tarifas de clases grupales, semiprivadas y privadas. Todo el material va incluido.<span class="en">Ask for our lesson prices, equipment included.</span></p>
+    </div>
+  </div>
+
+  <div class="dep">
+    <div class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="#F47B20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="26" width="80" height="50" rx="6"/><path d="M10 42h80M24 62h18"/></svg></div>
+    <div>
+      <div class="h bebas">Depósito <span>en cada alquiler</span></div>
+      <p>En cada alquiler se deja un depósito que se devuelve íntegramente al entregar el material alquilado.<span class="en">A deposit is required for every rental and is refunded in full when the equipment is returned.</span></p>
+    </div>
+  </div>
+  <footer>
+    <img src="wordmark_light.png" alt="Kontraola Escuela Surf School">
+    <div class="c">
+      <div class="tel">Tel · WhatsApp 629 629 301</div>
+      <b>www.kontraolasurftenerife.com</b> · kontraola@gmail.com<br>
+      Calle México, C.C. Las Palmeras, Local 11 · Playa de Las Américas · Tenerife
+    </div>
+  </footer>
+</div>
+</body>
+</html>
