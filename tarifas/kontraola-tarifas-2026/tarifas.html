@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tarifas Kontraola Surf School</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+  @page { size: A4 portrait; margin: 0; }
+  :root{ --bk:#121212; --bk2:#1C1C1C; --or:#F47B20; --or2:#FF9A3C; --wh:#FFFFFF; --mu:#B8B8B8; --line:rgba(255,255,255,.14); }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:210mm;height:297mm;background:var(--bk)}
+  body{font-family:'Montserrat',sans-serif;color:var(--wh);-webkit-font-smoothing:antialiased;overflow:hidden}
+  .page{position:relative;width:210mm;height:297mm;overflow:hidden;background:var(--bk);padding:0 12mm}
+  .bebas{font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:.03em}
+  .stripe{position:absolute;left:0;right:0;top:0;height:5mm;background:var(--or)}
+
+  header{display:flex;align-items:center;gap:8mm;padding:10mm 0 5mm 0;border-bottom:0.5mm solid var(--or)}
+  header img{width:30mm;height:30mm}
+  header .t h1{font-size:42pt;line-height:.9;color:var(--wh)}
+  header .t h1 span{color:var(--or)}
+  header .t .en{font-size:9pt;letter-spacing:.3em;text-transform:uppercase;color:var(--or2);font-weight:700;margin-top:1.5mm}
+  header .t .valid{font-size:8.5pt;color:var(--mu);margin-top:2mm;font-weight:500}
+  header .t .valid b{color:var(--wh);font-weight:600}
+
+  h2{font-size:19pt;color:var(--or);margin:4.5mm 0 2.5mm 0;display:flex;align-items:baseline;gap:3mm}
+  h2 small{font-family:'Montserrat',sans-serif;font-size:7.5pt;letter-spacing:.25em;text-transform:uppercase;color:var(--mu);font-weight:700}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}
+  .card{background:var(--bk2);border:0.35mm solid var(--line);border-radius:3mm;padding:3.5mm 5mm 3.5mm 5mm;position:relative;overflow:hidden}
+  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1.6mm;background:var(--or)}
+  .card .n{font-size:17pt;line-height:1;color:var(--wh)}
+  .card .e{font-size:7.5pt;color:var(--mu);font-weight:500;margin-top:1mm;letter-spacing:.04em}
+  .card .p{font-size:28pt;line-height:1;color:var(--or);margin-top:2mm}
+  .card .p small{font-family:'Montserrat',sans-serif;font-size:8pt;color:var(--mu);font-weight:600;letter-spacing:.05em;margin-left:1mm}
+  .card .d{font-size:7.5pt;color:var(--mu);margin-top:1.5mm;line-height:1.4;font-weight:500}
+
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+  table{width:100%;border-collapse:collapse}
+  th,td{padding:1.8mm 3mm;text-align:left;font-size:9.5pt;white-space:nowrap}
+  th{font-size:7pt;letter-spacing:.16em;text-transform:uppercase;color:var(--mu);font-weight:700;border-bottom:0.35mm solid var(--or)}
+  td{border-bottom:0.25mm solid var(--line);font-weight:500}
+  td.pr{font-family:'Bebas Neue',sans-serif;font-size:16pt;color:var(--or);letter-spacing:.03em;text-align:right;white-space:nowrap}
+  td.lbl{color:var(--wh);font-weight:600}
+  td.lbl small{display:block;font-size:7.5pt;color:var(--mu);font-weight:500}
+  th.r{text-align:right}
+  .tbl{background:var(--bk2);border:0.35mm solid var(--line);border-radius:3mm;padding:3mm 3mm 1mm 3mm}
+  .tbl .tt{font-size:15pt;color:var(--wh);padding:.5mm 3mm 1.5mm 3mm}
+  .tbl .tt span{color:var(--or)}
+  .tbl .tt small{display:block;font-family:'Montserrat',sans-serif;font-size:7.5pt;color:var(--mu);letter-spacing:.04em;font-weight:500;margin-top:.5mm}
+
+  .inc{display:grid;grid-template-columns:1.25fr 1fr;gap:4mm;margin-top:1mm}
+  .box{background:var(--bk2);border:0.35mm solid var(--line);border-radius:3mm;padding:3.5mm 5mm}
+  .box .h{font-size:14pt;color:var(--wh);margin-bottom:2mm}
+  .box .h span{color:var(--or)}
+  .box ul{list-style:none;columns:2;column-gap:5mm}
+  .box li{font-size:8.5pt;color:#E6E6E6;font-weight:500;padding:.7mm 0 .7mm 4.5mm;position:relative;break-inside:avoid}
+  .box li::before{content:"";position:absolute;left:0;top:2.4mm;width:2.2mm;height:2.2mm;background:var(--or);transform:rotate(45deg)}
+  .box .kv{display:grid;grid-template-columns:auto 1fr;gap:1.2mm 4mm;font-size:8.5pt}
+  .box .kv b{color:var(--or2);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:7.5pt;padding-top:.6mm}
+  .box .kv span{color:#E6E6E6;font-weight:500}
+
+  .adapt{margin-top:3.5mm;background:linear-gradient(90deg,rgba(244,123,32,.22),rgba(244,123,32,.06));border:0.35mm solid rgba(244,123,32,.6);border-radius:3mm;padding:3.5mm 5mm;display:flex;align-items:center;justify-content:space-between;gap:6mm}
+  .adapt .n{font-size:15pt;color:var(--wh);line-height:1}
+  .adapt .d{font-size:8pt;color:#E6E6E6;margin-top:1.2mm;font-weight:500;line-height:1.4}
+  .adapt .p{font-size:26pt;color:var(--or);line-height:1;white-space:nowrap}
+  .adapt .p small{font-family:'Montserrat',sans-serif;font-size:7.5pt;color:var(--mu);font-weight:600;display:block;text-align:right;letter-spacing:.05em}
+
+  footer{position:absolute;left:12mm;right:12mm;bottom:8mm;border-top:0.35mm solid var(--line);padding-top:3mm;display:flex;align-items:flex-end;justify-content:space-between}
+  footer img{height:10mm}
+  footer .c{text-align:right;font-size:8pt;color:var(--mu);line-height:1.6;font-weight:500}
+  footer .c b{color:var(--wh);font-weight:700}
+  footer .c .tel{font-family:'Bebas Neue',sans-serif;font-size:16pt;color:var(--or);letter-spacing:.05em;line-height:1.1}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="stripe"></div>
+  <header>
+    <img src="badge.png" alt="Kontraola">
+    <div class="t">
+      <h1 class="bebas">Tarifas <span>clases de surf</span></h1>
+      <div class="en">Surf lesson price list · Tenerife</div>
+      <div class="valid">Válido desde el <b>1 de diciembre de 2026</b> · Valid from 1 December 2026 · IVA incluido</div>
+    </div>
+  </header>
+
+  <h2 class="bebas">Clases sueltas <small>Single lessons · 2 horas</small></h2>
+  <div class="cards">
+    <div class="card">
+      <div class="n bebas">Clase grupal</div>
+      <div class="e">Group lesson · hasta 6 personas</div>
+      <div class="p bebas">40 €<small>/ persona</small></div>
+      <div class="d">Principiantes. De 13 a 94 años. Grupos reducidos con instructor titulado.</div>
+    </div>
+    <div class="card">
+      <div class="n bebas">Clase semiprivada</div>
+      <div class="e">Semi-private lesson · 2 personas</div>
+      <div class="p bebas">55 €<small>/ persona</small></div>
+      <div class="d">Ideal para parejas y amigos. Atención casi individual durante toda la clase.</div>
+    </div>
+    <div class="card">
+      <div class="n bebas">Clase privada</div>
+      <div class="e">Private lesson · 1 persona</div>
+      <div class="p bebas">80 €<small>/ persona</small></div>
+      <div class="d">Un instructor solo para ti. Todos los niveles, de 5 a 80 años.</div>
+    </div>
+  </div>
+
+  <div class="row2" style="margin-top:3.5mm">
+    <div class="tbl">
+      <div class="tt bebas">Privada para <span>grupos propios</span><small>Private lesson for your own group · price per person</small></div>
+      <table>
+        <tr><th>Personas</th><th class="r">Por persona</th><th class="r">Total clase</th></tr>
+        <tr><td class="lbl">3 personas</td><td class="pr">55 €</td><td class="pr">165 €</td></tr>
+        <tr><td class="lbl">4 personas</td><td class="pr">50 €</td><td class="pr">200 €</td></tr>
+        <tr><td class="lbl">5 personas</td><td class="pr">45 €</td><td class="pr">225 €</td></tr>
+      </table>
+    </div>
+    <div class="box">
+      <div class="h bebas">Incluido en <span>todas las clases</span></div>
+      <ul>
+        <li>Tabla de surf</li>
+        <li>Traje de neopreno</li>
+        <li>Escarpines y casco</li>
+        <li>Lycra de la escuela</li>
+        <li>Seguro de accidentes</li>
+        <li>Taquillas y duchas</li>
+      </ul>
+      <div class="kv" style="margin-top:2.5mm">
+        <b>Duración</b><span>2 horas por clase · 2 hours</span>
+        <b>Idiomas</b><span>Español, English, Italiano, Français, Deutsch</span>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="bebas">Bonos <small>Packages · validez 90 días · 90-day validity</small></h2>
+  <div class="row2">
+    <div class="tbl">
+      <div class="tt bebas">Bonos <span>clases privadas</span><small>Private lesson packages · precio total del bono</small></div>
+      <table>
+        <tr><th>Bono</th><th class="r">1 persona</th><th class="r">2 personas</th></tr>
+        <tr><td class="lbl">3 clases<small>3 lessons</small></td><td class="pr">215 €</td><td class="pr">300 €</td></tr>
+        <tr><td class="lbl">5 clases<small>5 lessons</small></td><td class="pr">330 €</td><td class="pr">465 €</td></tr>
+      </table>
+    </div>
+    <div class="tbl">
+      <div class="tt bebas">Bonos <span>clases grupales</span><small>Group lesson packages · precio total del bono</small></div>
+      <table>
+        <tr><th>Bono</th><th class="r">1 persona</th><th class="r">2 personas</th></tr>
+        <tr><td class="lbl">3 clases<small>3 lessons</small></td><td class="pr">115 €</td><td class="pr">230 €</td></tr>
+        <tr><td class="lbl">5 clases<small>5 lessons</small></td><td class="pr">170 €</td><td class="pr">340 €</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="adapt">
+    <div>
+      <div class="n bebas">Surf adaptado e inclusivo <span style="color:var(--or)">· Adaptive surfing</span></div>
+      <div class="d">Clase individual para personas con discapacidad o diversidad funcional, impartida por Félix Trujillo, monitor con titulación específica en surf adaptado. Solo bajo petición: llámanos o escríbenos por WhatsApp.</div>
+    </div>
+    <div class="p bebas">100 €<small>clase individual</small></div>
+  </div>
+
+  <footer>
+    <img src="wordmark_light.png" alt="Kontraola Escuela Surf School">
+    <div class="c">
+      <div class="tel">Tel · WhatsApp 629 629 301</div>
+      <b>www.kontraolasurftenerife.com</b> · kontraola@gmail.com<br>
+      Calle México, C.C. Las Palmeras, Local 11 · Playa de Las Américas · Tenerife
+    </div>
+  </footer>
+</div>
+</body>
+</html>
