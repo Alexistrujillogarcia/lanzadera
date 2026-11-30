@@ -56,9 +56,11 @@
   .inc{display:grid;grid-template-columns:1.25fr 1fr;gap:4mm;margin-top:1mm}
   .box{background:var(--bk2);border:0.35mm solid var(--line);border-radius:3mm;padding:3.5mm 5mm}
   .box .h{font-size:14pt;color:var(--wh);margin-bottom:2mm}
+  .box .h small{display:block;font-family:'Montserrat',sans-serif;font-size:6.5pt;color:var(--mu);opacity:.8;font-style:italic;font-weight:500;letter-spacing:.02em;margin-top:.3mm}
+  .box li .en{display:block;line-height:1.2}
   .box .h span{color:var(--or)}
   .box ul{list-style:none;columns:2;column-gap:5mm}
-  .box li{font-size:8.5pt;color:#E6E6E6;font-weight:500;padding:.7mm 0 .7mm 4.5mm;position:relative;break-inside:avoid}
+  .box li{font-size:8.5pt;color:#E6E6E6;font-weight:500;padding:.5mm 0 .5mm 4.5mm;position:relative;break-inside:avoid}
   .box li::before{content:"";position:absolute;left:0;top:2.4mm;width:2.2mm;height:2.2mm;background:var(--or);transform:rotate(45deg)}
   .box .kv{display:grid;grid-template-columns:auto 1fr;gap:1.2mm 4mm;font-size:8.5pt}
   .box .kv b{color:var(--or2);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:7.5pt;padding-top:.6mm}
@@ -122,16 +124,16 @@
       </table>
     </div>
     <div class="box">
-      <div class="h bebas">Incluido en <span>todas las clases</span></div>
+      <div class="h bebas">Incluido en <span>todas las clases</span><small>Included in every lesson</small></div>
       <ul>
-        <li>Tabla de surf</li>
-        <li>Traje de neopreno</li>
-        <li>Escarpines y casco</li>
-        <li>Lycra de la escuela</li>
-        <li>Seguro de accidentes</li>
-        <li>Taquillas y duchas</li>
+        <li>Tabla de surf<span class="en">Surfboard</span></li>
+        <li>Traje de neopreno<span class="en">Wetsuit</span></li>
+        <li>Escarpines y casco<span class="en">Booties &amp; helmet</span></li>
+        <li>Lycra de la escuela<span class="en">School rash guard</span></li>
+        <li>Seguro de accidentes<span class="en">Accident insurance</span></li>
+        <li>Taquillas y duchas<span class="en">Lockers &amp; showers</span></li>
       </ul>
-      <div class="kv" style="margin-top:2.5mm">
+      <div class="kv" style="margin-top:2mm">
         <b>Duración</b><span>2 horas por clase <span class="en">2 hours</span></span>
         <b>Idiomas</b><span>Español, inglés, italiano y francés <span class="en">Spanish, English, Italian, French</span></span>
       </div>
