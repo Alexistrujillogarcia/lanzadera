@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>QR fotos Kontraola</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+  @page{size:A4 portrait;margin:0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:210mm;height:297mm;background:#fff}
+  body{font-family:'Montserrat',sans-serif;color:#121212;-webkit-font-smoothing:antialiased;overflow:hidden}
+  .page{position:relative;width:210mm;height:297mm;padding:12mm 12mm}
+  .bebas{font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:.03em}
+  header{display:flex;align-items:center;gap:6mm;border-bottom:0.5mm solid #F47B20;padding-bottom:4mm}
+  header img{width:22mm;height:22mm}
+  header h1{font-size:30pt;line-height:.95}
+  header h1 span{color:#F47B20}
+  header p{font-size:8.5pt;color:#555;margin-top:1.5mm;font-weight:500}
+  header p b{color:#121212}
+  h2{font-size:15pt;margin:7mm 0 3mm 0;color:#F47B20}
+  h2 small{font-family:'Montserrat',sans-serif;font-size:7.5pt;color:#666;font-weight:600;letter-spacing:.15em;text-transform:uppercase;margin-left:3mm}
+  .row{display:flex;align-items:flex-end;gap:8mm;flex-wrap:wrap}
+  .qr{position:relative;background:#fff;outline:0.25mm dashed #bbb;outline-offset:2mm}
+  .qr img.code{display:block;width:100%;height:100%}
+  .qr .logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:22%;height:22%;background:#fff;border-radius:50%;padding:3%}
+  .qr .logo img{width:100%;height:100%;display:block}
+  .item{text-align:center}
+  .item .lbl{font-size:8pt;color:#555;font-weight:600;margin-top:3.5mm}
+  .note{margin-top:8mm;background:#F6F6F6;border:0.3mm solid #e2e2e2;border-radius:3mm;padding:4mm 5mm;font-size:8.5pt;color:#333;line-height:1.5;font-weight:500}
+  .note b{color:#121212}
+  footer{position:absolute;left:12mm;right:12mm;bottom:9mm;display:flex;justify-content:space-between;align-items:flex-end;border-top:0.3mm solid #e2e2e2;padding-top:3mm;font-size:7.5pt;color:#666;font-weight:500}
+  footer img{height:9mm}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <img src="badge.png" alt="">
+    <div>
+      <h1 class="bebas">QR <span>fotos de tu clase</span></h1>
+      <p>Enlace: <b>https://kontraola.santacruzfotolab.com</b> · Recorta por la línea de puntos el tamaño que encaje en el cartel</p>
+    </div>
+  </header>
+
+  <h2 class="bebas">QR sencillo <small>Negro sobre blanco · máxima legibilidad</small></h2>
+  <div class="row">
+    <div class="item"><div class="qr" style="width:40mm;height:40mm"><img class="code" src="out/QR-fotos-kontraola.svg" alt=""></div><div class="lbl">4 cm</div></div>
+    <div class="item"><div class="qr" style="width:50mm;height:50mm"><img class="code" src="out/QR-fotos-kontraola.svg" alt=""></div><div class="lbl">5 cm</div></div>
+    <div class="item"><div class="qr" style="width:60mm;height:60mm"><img class="code" src="out/QR-fotos-kontraola.svg" alt=""></div><div class="lbl">6 cm</div></div>
+  </div>
+
+  <h2 class="bebas">QR con el logo <small>Mismo enlace · corrección de errores alta</small></h2>
+  <div class="row">
+    <div class="item"><div class="qr" style="width:40mm;height:40mm"><img class="code" src="out/QR-fotos-kontraola.svg" alt=""><div class="logo"><img src="badge.png" alt=""></div></div><div class="lbl">4 cm</div></div>
+    <div class="item"><div class="qr" style="width:50mm;height:50mm"><img class="code" src="out/QR-fotos-kontraola.svg" alt=""><div class="logo"><img src="badge.png" alt=""></div></div><div class="lbl">5 cm</div></div>
+    <div class="item"><div class="qr" style="width:60mm;height:60mm"><img class="code" src="out/QR-fotos-kontraola.svg" alt=""><div class="logo"><img src="badge.png" alt=""></div></div><div class="lbl">6 cm</div></div>
+  </div>
+
+  <div class="note">
+    <b>Consejos para pegarlo sobre el cartel.</b> Deja siempre un margen blanco alrededor del código (ya va incluido dentro de la línea de puntos). Un QR de 4 cm se lee bien a unos 40 cm de distancia y uno de 6 cm a casi un metro. Imprime en papel mate o vinilo mate: el brillo del plástico dificulta la lectura con el móvil. Comprueba el código con la cámara del teléfono antes de pegarlo.
+  </div>
+
+  <footer>
+    <img src="wordmark_dark.png" alt="">
+    <div>Kontraola Surf School · kontraola.santacruzfotolab.com</div>
+  </footer>
+</div>
+</body>
+</html>
