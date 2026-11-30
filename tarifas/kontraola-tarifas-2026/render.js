@@ -7,7 +7,7 @@ const path = require('path');
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(300);
   await page.pdf({ path: 'out/'+(process.argv[3]||'Tarifas-Kontraola-Surf-School-2026')+'.pdf', format: 'A4', printBackground: true, preferCSSPageSize: true });
-  await page.screenshot({ path: 'out/'+(process.argv[3]||'Tarifas-Kontraola-Surf-School-2026')+'.png' });
+  await page.screenshot({ path: 'out/'+(process.argv[3]||'Tarifas-Kontraola-Surf-School-2026')+'.png', omitBackground: process.argv[4]==='transparent' });
   await browser.close();
   console.log('done');
 })();
