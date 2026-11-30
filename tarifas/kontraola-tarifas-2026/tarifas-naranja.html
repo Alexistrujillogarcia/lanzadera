@@ -18,18 +18,22 @@
   header img{width:30mm;height:30mm}
   header .t h1{font-size:42pt;line-height:.9;color:var(--wh)}
   header .t h1 span{color:var(--or)}
-  header .t .en{font-size:9pt;letter-spacing:.3em;text-transform:uppercase;color:var(--or2);font-weight:700;margin-top:1.5mm}
+  header .t .en{font-size:7pt;letter-spacing:.28em;text-transform:uppercase;color:var(--or2);font-weight:700;margin-top:1.5mm}
   header .t .valid{font-size:8.5pt;color:var(--mu);margin-top:2mm;font-weight:500}
+  header .t .valid .en2{display:block;font-size:6.5pt;color:var(--mu);opacity:.8;margin-top:.6mm;font-style:italic}
   header .t .valid b{color:var(--wh);font-weight:600}
 
   h2{font-size:19pt;color:var(--or);margin:4.5mm 0 2.5mm 0;display:flex;align-items:baseline;gap:3mm}
   h2 small{font-family:'Montserrat',sans-serif;font-size:7.5pt;letter-spacing:.25em;text-transform:uppercase;color:var(--mu);font-weight:700}
+  h2 small i{font-style:italic;font-weight:500;letter-spacing:.08em;text-transform:none;font-size:6.5pt;opacity:.8}
+  .en{font-size:6.5pt;color:var(--mu);opacity:.8;font-style:italic;font-weight:500;letter-spacing:.02em}
 
   .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}
   .card{background:var(--bk2);border:0.35mm solid var(--line);border-radius:3mm;padding:3.5mm 5mm 3.5mm 5mm;position:relative;overflow:hidden}
   .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1.6mm;background:var(--or)}
   .card .n{font-size:17pt;line-height:1;color:var(--wh)}
-  .card .e{font-size:7.5pt;color:var(--mu);font-weight:500;margin-top:1mm;letter-spacing:.04em}
+  .card .e{font-size:7.5pt;color:#E6E6E6;font-weight:500;margin-top:1mm;letter-spacing:.04em}
+  .card .en{display:block;margin-top:.4mm}
   .card .p{font-size:28pt;line-height:1;color:var(--or);margin-top:2mm}
   .card .p small{font-family:'Montserrat',sans-serif;font-size:8pt;color:var(--mu);font-weight:600;letter-spacing:.05em;margin-left:1mm}
   .card .d{font-size:7.5pt;color:var(--mu);margin-top:1.5mm;line-height:1.4;font-weight:500}
@@ -41,12 +45,13 @@
   td{border-bottom:0.25mm solid var(--line);font-weight:500}
   td.pr{font-family:'Bebas Neue',sans-serif;font-size:16pt;color:var(--or);letter-spacing:.03em;text-align:right;white-space:nowrap}
   td.lbl{color:var(--wh);font-weight:600}
-  td.lbl small{display:block;font-size:7.5pt;color:var(--mu);font-weight:500}
+  td.lbl small{display:block;font-size:6.5pt;color:var(--mu);font-weight:500;font-style:italic;opacity:.8}
   th.r{text-align:right}
   .tbl{background:var(--bk2);border:0.35mm solid var(--line);border-radius:3mm;padding:3mm 3mm 1mm 3mm}
   .tbl .tt{font-size:15pt;color:var(--wh);padding:.5mm 3mm 1.5mm 3mm}
   .tbl .tt span{color:var(--or)}
-  .tbl .tt small{display:block;font-family:'Montserrat',sans-serif;font-size:7.5pt;color:var(--mu);letter-spacing:.04em;font-weight:500;margin-top:.5mm}
+  .tbl .tt small{display:block;font-family:'Montserrat',sans-serif;font-size:7.5pt;color:#E6E6E6;letter-spacing:.04em;font-weight:500;margin-top:.5mm}
+  .tbl .tt small i{display:block;font-size:6.5pt;color:var(--mu);opacity:.8;font-weight:500}
 
   .inc{display:grid;grid-template-columns:1.25fr 1fr;gap:4mm;margin-top:1mm}
   .box{background:var(--bk2);border:0.35mm solid var(--line);border-radius:3mm;padding:3.5mm 5mm}
@@ -76,7 +81,7 @@
   .stripe{background:#121212}
   header{border-bottom-color:#121212}
   header .t h1{color:#121212} header .t h1 span{color:#fff}
-  header .t .en{color:#121212} header .t .valid{color:rgba(0,0,0,.72)} header .t .valid b{color:#121212}
+  header .t .en{color:#121212} header .t .valid{color:rgba(0,0,0,.72)} header .t .valid b{color:#121212} header .t .valid .en2{color:rgba(0,0,0,.65)}
   h2{color:#121212} h2 small{color:rgba(0,0,0,.65)}
   .card,.tbl,.box,.adapt{background:#161616;border-color:rgba(0,0,0,.35);box-shadow:0 2mm 6mm rgba(0,0,0,.18)}
   .card::before{background:#fff}
@@ -91,28 +96,28 @@
     <img src="badge.png" alt="Kontraola">
     <div class="t">
       <h1 class="bebas">Tarifas <span>clases de surf</span></h1>
-      <div class="en">Surf lesson price list · Tenerife</div>
-      <div class="valid">Válido desde el <b>1 de diciembre de 2026</b> · Valid from 1 December 2026 · IGIC incluido</div>
+      <div class="en">Surf lesson price list</div>
+      <div class="valid">Válido desde el <b>1 de diciembre de 2026</b> · Precios por persona · IGIC incluido<span class="en2">Valid from 1 December 2026 · Prices per person · Tax included</span></div>
     </div>
   </header>
 
-  <h2 class="bebas">Clases sueltas <small>Single lessons · 2 horas</small></h2>
+  <h2 class="bebas">Clases sueltas <small>2 horas · <i>Single lessons</i></small></h2>
   <div class="cards">
     <div class="card">
       <div class="n bebas">Clase grupal</div>
-      <div class="e">Group lesson · hasta 6 personas</div>
+      <div class="e">Hasta 6 personas<span class="en">Group lesson · up to 6 people</span></div>
       <div class="p bebas">40 €<small>/ persona</small></div>
       <div class="d">Principiantes. De 13 a 94 años. Grupos reducidos con instructor titulado.</div>
     </div>
     <div class="card">
       <div class="n bebas">Clase semiprivada</div>
-      <div class="e">Semi-private lesson · 2 personas</div>
+      <div class="e">2 personas<span class="en">Semi-private lesson · 2 people</span></div>
       <div class="p bebas">55 €<small>/ persona</small></div>
       <div class="d">Ideal para parejas y amigos. Atención casi individual durante toda la clase.</div>
     </div>
     <div class="card">
       <div class="n bebas">Clase privada</div>
-      <div class="e">Private lesson · 1 persona</div>
+      <div class="e">1 persona<span class="en">Private lesson · 1 person</span></div>
       <div class="p bebas">80 €<small>/ persona</small></div>
       <div class="d">Un instructor solo para ti. Todos los niveles, de 5 a 80 años.</div>
     </div>
@@ -120,7 +125,7 @@
 
   <div class="row2" style="margin-top:3.5mm">
     <div class="tbl">
-      <div class="tt bebas">Privada para <span>grupos propios</span><small>Private lesson for your own group · price per person</small></div>
+      <div class="tt bebas">Privada para <span>grupos propios</span><small>Precio por persona<i>Private lesson for your own group · price per person</i></small></div>
       <table>
         <tr><th>Personas</th><th class="r">Por persona</th><th class="r">Total clase</th></tr>
         <tr><td class="lbl">3 personas</td><td class="pr">55 €</td><td class="pr">165 €</td></tr>
@@ -139,16 +144,16 @@
         <li>Taquillas y duchas</li>
       </ul>
       <div class="kv" style="margin-top:2.5mm">
-        <b>Duración</b><span>2 horas por clase · 2 hours</span>
-        <b>Idiomas</b><span>Español, English, Italiano, Français, Deutsch</span>
+        <b>Duración</b><span>2 horas por clase <span class="en">2 hours</span></span>
+        <b>Idiomas</b><span>Español, inglés, italiano y francés <span class="en">Spanish, English, Italian, French</span></span>
       </div>
     </div>
   </div>
 
-  <h2 class="bebas">Bonos <small>Packages · validez 90 días · 90-day validity</small></h2>
+  <h2 class="bebas">Bonos <small>Validez 90 días · <i>Packages · 90-day validity</i></small></h2>
   <div class="row2">
     <div class="tbl">
-      <div class="tt bebas">Bonos <span>clases privadas</span><small>Private lesson packages · precio total del bono</small></div>
+      <div class="tt bebas">Bonos <span>clases privadas</span><small>Precio total del bono<i>Private lesson packages · total price</i></small></div>
       <table>
         <tr><th>Bono</th><th class="r">1 persona</th><th class="r">2 personas</th></tr>
         <tr><td class="lbl">3 clases<small>3 lessons</small></td><td class="pr">215 €</td><td class="pr">300 €</td></tr>
@@ -156,7 +161,7 @@
       </table>
     </div>
     <div class="tbl">
-      <div class="tt bebas">Bonos <span>clases grupales</span><small>Group lesson packages · precio total del bono</small></div>
+      <div class="tt bebas">Bonos <span>clases grupales</span><small>Precio total del bono<i>Group lesson packages · total price</i></small></div>
       <table>
         <tr><th>Bono</th><th class="r">1 persona</th><th class="r">2 personas</th></tr>
         <tr><td class="lbl">3 clases<small>3 lessons</small></td><td class="pr">115 €</td><td class="pr">230 €</td></tr>
@@ -167,7 +172,7 @@
 
   <div class="adapt">
     <div>
-      <div class="n bebas">Surf adaptado e inclusivo <span style="color:var(--or)">· Adaptive surfing</span></div>
+      <div class="n bebas">Surf adaptado e inclusivo <span class="en" style="font-family:'Montserrat',sans-serif;color:var(--mu)">· Adaptive &amp; inclusive surfing</span></div>
       <div class="d">Clase individual para personas con discapacidad o diversidad funcional, impartida por Félix Trujillo, monitor con titulación específica en surf adaptado. Solo bajo petición: llámanos o escríbenos por WhatsApp.</div>
     </div>
     <div class="p bebas">100 €<small>clase individual</small></div>
