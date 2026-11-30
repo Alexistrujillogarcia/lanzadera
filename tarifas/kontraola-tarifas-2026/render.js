@@ -3,11 +3,11 @@ const path = require('path');
 (async () => {
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 794, height: 1123 }, deviceScaleFactor: 3 });
-  await page.goto('file://' + path.resolve('tarifas.html'), { waitUntil: 'networkidle' });
+  await page.goto('file://' + path.resolve(process.argv[2]||'tarifas.html'), { waitUntil: 'networkidle' });
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(300);
-  await page.pdf({ path: 'out/Tarifas-Kontraola-Surf-School-2026.pdf', format: 'A4', printBackground: true, preferCSSPageSize: true });
-  await page.screenshot({ path: 'out/Tarifas-Kontraola-Surf-School-2026.png' });
+  await page.pdf({ path: 'out/'+(process.argv[3]||'Tarifas-Kontraola-Surf-School-2026')+'.pdf', format: 'A4', printBackground: true, preferCSSPageSize: true });
+  await page.screenshot({ path: 'out/'+(process.argv[3]||'Tarifas-Kontraola-Surf-School-2026')+'.png' });
   await browser.close();
   console.log('done');
 })();
