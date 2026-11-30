@@ -16,10 +16,10 @@
   .page{position:relative;width:210mm;height:297mm;overflow:hidden;background:var(--navy)}
 
   /* HERO */
-  .hero{position:absolute;inset:0 0 auto 0;height:138mm;overflow:hidden}
-  .hero img.photo{width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block}
+  .hero{position:absolute;inset:0 0 auto 0;height:118mm;overflow:hidden}
+  .hero img.photo{width:100%;height:100%;object-fit:cover;object-position:50% 62%;display:block}
   .hero::after{content:"";position:absolute;inset:0;
-    background:linear-gradient(180deg,rgba(11,27,43,.05) 0%,rgba(11,27,43,0) 35%,rgba(11,27,43,.55) 70%,var(--navy) 100%)}
+    background:linear-gradient(180deg,rgba(11,27,43,.05) 0%,rgba(11,27,43,0) 60%,rgba(11,27,43,.35) 88%,var(--navy) 100%)}
   .hero::before{content:"";position:absolute;inset:0;z-index:1;
     background:linear-gradient(90deg,rgba(11,27,43,.45) 0%,rgba(11,27,43,0) 45%)}
   .badge{position:absolute;top:10mm;left:12mm;width:36mm;height:36mm;z-index:3;
@@ -27,30 +27,30 @@
   .tag{position:absolute;top:13mm;right:12mm;z-index:3;background:var(--orange);color:#fff;
     font-weight:700;font-size:8.5pt;letter-spacing:.22em;text-transform:uppercase;padding:3.2mm 5.5mm;border-radius:999px;
     box-shadow:0 3mm 8mm rgba(0,0,0,.35)}
-  .hero-text{position:absolute;left:12mm;right:12mm;bottom:12mm;z-index:3}
-  .kicker{font-size:9.5pt;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--orange2);margin-bottom:2mm}
-  h1{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:54pt;line-height:.9;letter-spacing:.02em;color:#fff;
+  .hero-text{margin-bottom:6mm}
+  .kicker{font-size:8.5pt;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--orange2);margin-bottom:2mm}
+  h1{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:44pt;line-height:.9;letter-spacing:.02em;color:#fff;
     text-shadow:0 3mm 10mm rgba(0,0,0,.45)}
   h1 span{color:var(--orange)}
-  .sub{margin-top:3mm;font-size:12pt;font-weight:500;color:#EAF1F8;letter-spacing:.04em}
+  .sub{margin-top:2mm;font-size:10.5pt;font-weight:500;color:#EAF1F8;letter-spacing:.04em}
 
   /* TICKET CUT */
-  .cut{position:absolute;top:138mm;left:0;right:0;height:0;border-top:0.5mm dashed rgba(255,255,255,.22);z-index:4}
+  .cut{position:absolute;top:118mm;left:0;right:0;height:0;border-top:0.5mm dashed rgba(255,255,255,.22);z-index:4}
   .cut::before,.cut::after{content:"";position:absolute;top:-5mm;width:10mm;height:10mm;border-radius:50%;background:#071220}
   .cut::before{left:-5mm}.cut::after{right:-5mm}
 
   /* BODY */
-  .body{position:absolute;top:138mm;left:0;right:0;bottom:0;padding:12mm 12mm 0 12mm;
+  .body{position:absolute;top:118mm;left:0;right:0;bottom:0;padding:9mm 12mm 0 12mm;
     background:radial-gradient(120% 60% at 100% 100%,rgba(244,123,32,.16) 0%,rgba(244,123,32,0) 60%),var(--navy)}
   .label{font-size:8.5pt;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--orange2)}
-  .name{font-family:'Bebas Neue',sans-serif;font-size:44pt;line-height:.95;letter-spacing:.03em;color:#fff;margin-top:1.5mm}
-  .dream{font-family:'Caveat',cursive;font-weight:700;font-size:30pt;line-height:1;color:var(--orange2);margin-top:1.5mm;transform:rotate(-2deg);transform-origin:left center;display:inline-block}
-  .from{margin-top:5mm;display:flex;align-items:baseline;gap:4mm;white-space:nowrap}
+  .name{font-family:'Bebas Neue',sans-serif;font-size:40pt;line-height:.95;letter-spacing:.03em;color:#fff;margin-top:1.5mm}
+  .dream{font-family:'Caveat',cursive;font-weight:700;font-size:26pt;line-height:1;color:var(--orange2);margin-top:1.5mm;transform:rotate(-2deg);transform-origin:left center;display:inline-block}
+  .from{margin-top:3.5mm;display:flex;align-items:baseline;gap:4mm;white-space:nowrap}
   .from .who{font-size:17pt;font-weight:600;color:#fff}
   .from .note{font-size:9.5pt;color:var(--muted);font-weight:500}
 
-  .grid{margin-top:6mm;display:grid;grid-template-columns:1fr 1fr;gap:4mm}
-  .card{border:0.35mm solid var(--line);border-radius:4mm;padding:4.5mm 6mm;background:rgba(255,255,255,.035)}
+  .grid{margin-top:5mm;display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+  .card{border:0.35mm solid var(--line);border-radius:4mm;padding:4mm 6mm;background:rgba(255,255,255,.035)}
   .card.wide{grid-column:1/3}
   .card .l{font-size:7.5pt;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin-bottom:2mm}
   .card .v{font-size:13pt;font-weight:600;color:#fff;line-height:1.25}
@@ -64,7 +64,7 @@
   .footer img{height:10mm;display:block}
   .footer .web{text-align:right;font-size:8.5pt;color:var(--muted);line-height:1.6;font-weight:500}
   .footer .web b{color:#fff;font-weight:600;letter-spacing:.06em}
-  .serial{position:absolute;right:12mm;top:12mm;text-align:right;font-size:7.5pt;letter-spacing:.2em;color:var(--muted);font-weight:600}
+  .serial{position:absolute;right:12mm;top:9mm;text-align:right;font-size:7.5pt;letter-spacing:.2em;color:var(--muted);font-weight:600}
   .serial b{display:block;color:#fff;font-size:9pt;letter-spacing:.25em;margin-top:.5mm}
 </style>
 </head>
@@ -74,15 +74,15 @@
     <img class="photo" src="photo_wave.jpg" alt="">
     <img class="badge" src="badge.png" alt="Kontraola Surf School">
     <div class="tag">Buono regalo</div>
+  </div>
+  <div class="cut"></div>
+
+  <div class="body">
     <div class="hero-text">
       <div class="kicker">Kontraola Scuola di Surf · Tenerife</div>
       <h1>Lezione privata <span>di surf</span></h1>
       <div class="sub">Lezione privata · Un istruttore solo per te, per cavalcare la tua prima onda</div>
     </div>
-  </div>
-  <div class="cut"></div>
-
-  <div class="body">
     <div class="serial">N° ORDINE<b>NEJM8VPV</b></div>
     <div class="label">Per</div>
     <div class="name">Elisabetta Arcieri</div>
