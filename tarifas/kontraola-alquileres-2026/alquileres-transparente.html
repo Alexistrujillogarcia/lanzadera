@@ -28,8 +28,10 @@
   .card{background:var(--bk2);border:0.35mm solid var(--line);border-radius:3mm;padding:5.5mm 6mm;position:relative;overflow:hidden}
   .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1.6mm;background:var(--or)}
   .card .top{display:flex;align-items:center;gap:4mm;margin-bottom:2.5mm}
-  .card .ico{width:17mm;height:17mm;flex:none}
-  .card .ico svg{width:100%;height:100%}
+  .card .ico{width:18mm;height:18mm;flex:none}
+  .card .ico img{width:100%;height:100%;object-fit:contain;display:block}
+  .card .ico.dbl{width:34mm;display:flex;gap:2mm}
+  .card .ico.dbl img{width:16mm;height:16mm}
   .card .n{font-size:22pt;line-height:.95;color:var(--wh)}
   .card .n span{color:var(--or)}
   .card .n .en{display:block;font-family:'Montserrat',sans-serif;letter-spacing:.02em;margin-top:.8mm;line-height:1.2}
@@ -88,7 +90,7 @@
   <div class="grid">
     <div class="card">
       <div class="top">
-        <div class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="#F47B20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 6c14 0 26 30 26 54S64 94 50 94 24 84 24 60 36 6 50 6z"/><path d="M50 22v56M38 60l12 12 12-12"/></svg></div>
+        <div class="ico dbl"><img src="icons/tabla-de-surf.png" alt=""><img src="icons/bodyboard-aletas.png" alt=""></div>
         <div>
           <div class="n bebas">Tabla de surf <span>o bodyboard</span><span class="en">Surfboard or bodyboard</span></div>
           <div class="sub">Softboard, tabla rígida o bodyboard con aletas</div>
@@ -106,7 +108,7 @@
       <div class="card flat">
         <div>
           <div class="top" style="margin-bottom:1.5mm">
-            <div class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="#F47B20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M38 10h24l6 8 20 6-4 26-12-2v44H28V48l-12 2-4-26 20-6z"/><path d="M38 10c2 8 22 8 24 0"/></svg></div>
+            <div class="ico"><img src="icons/neopreno.png" alt=""></div>
             <div>
               <div class="n bebas">Neopreno<span class="en">Wetsuit</span></div>
               <div class="sub">2 horas, 4-5 horas o 1 día</div>
@@ -119,7 +121,7 @@
       <div class="card flat">
         <div>
           <div class="top" style="margin-bottom:1.5mm">
-            <div class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="#F47B20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M34 10h24v38l22 16c6 4 6 14-2 16H24c-8 0-10-8-6-14l16-18z"/><path d="M34 26h24"/></svg></div>
+            <div class="ico"><img src="icons/escarpines.png" alt=""></div>
             <div>
               <div class="n bebas">Escarpines<span class="en">Booties</span></div>
               <div class="sub">Por alquiler</div>
@@ -131,7 +133,7 @@
 
       <div class="card">
         <div class="top" style="margin-bottom:1.5mm">
-          <div class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="#F47B20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 70c0-10 10-16 42-16s42 6 42 16-10 16-42 16S8 80 8 70z"/><path d="M62 8L40 50"/><path d="M58 6c8-2 12 4 10 10"/></svg></div>
+          <div class="ico"><img src="icons/standup-paddle.png" alt=""></div>
           <div>
             <div class="n bebas">Stand up <span>paddle</span><span class="en">SUP board and paddle</span></div>
           </div>
